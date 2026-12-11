@@ -1,10 +1,12 @@
 { "translations": {
+    "No agenda items scheduled" : "لا توجد بنود مجدولة في جدول الأعمال",
     "%s (guest)" : "%s (ضيف)",
     "{actor} started a silent call" : "{actor} بدأ مكالمة صامتة",
     "__language_name__" : "__اسم اللغة__",
     "Call summary" : "ملخص المكالمة",
     "Call summary (%s)" : "ملخص المكالمة (%s)",
     "The call summary bot posts an overview message after the call listing all participants and outlining tasks" : "يقوم روبوت \"ملخص المكالمة\"بنشر رسالة عامة بعد المكالمة يسرد فيها جميع المشاركين و يحدد المهام",
+    "with attachment" : "مع مرفق",
     "Attendees" : "المشاركون",
     "Tasks" : "المهام",
     "Notes" : "الملاحظات Notes",
