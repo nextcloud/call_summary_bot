@@ -4,7 +4,7 @@ OC.L10N.register(
     "No agenda items scheduled" : "Geen agendapunten gepland",
     "Silent calls can be ignored and not trigger the agenda.\n\n- {reaction_ignore} Post {command_ignore} to ignore silent calls.\n- {reaction_continue} To enable it again later post {command_continue}" : "Oproepen zonder melding kunnen worden genegeerd en starten dan geen agenda.\n\n- {reaction_ignore} Stuur {command_ignore} om oproepen zonder melding te negeren.\n- {reaction_continue} Stuur later {command_continue} om het weer in te schakelen",
     "%s (guest)" : "%s (gast)",
-    "{actor} started a silent call" : "{actor} startte een oproep zonder melding",
+    "{actor} started a silent call" : "{actor} heeft een oproep zonder melding gestart",
     "__language_name__" : "Nederlands",
     "Call summary" : "Oproepsamenvatting",
     "Call summary (%s)" : "Oproepsamenvatting (%s)",
