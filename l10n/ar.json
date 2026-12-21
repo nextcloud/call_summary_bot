@@ -1,5 +1,6 @@
 { "translations": {
     "No agenda items scheduled" : "لا توجد بنود مجدولة في جدول الأعمال",
+    "Silent calls can be ignored and not trigger the agenda.\n\n- {reaction_ignore} Post {command_ignore} to ignore silent calls.\n- {reaction_continue} To enable it again later post {command_continue}" : "يمكن تجاهل المكالمات الصامتة وعدم تشغيل جدول الأعمال لها.\n\n- {reaction_ignore} انشر {command_ignore} لتجاهل المكالمات الصامتة.\n- {reaction_continue} لتفعيله مرة أخرى لاحقًا انشر {command_continue}",
     "%s (guest)" : "%s (ضيف)",
     "{actor} started a silent call" : "{actor} بدأ مكالمة صامتة",
     "__language_name__" : "__اسم اللغة__",
